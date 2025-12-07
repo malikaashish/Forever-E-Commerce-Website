@@ -2,7 +2,7 @@
 
 A full-stack MERN E-commerce application featuring a modern frontend, secure backend API, and an admin dashboard for managing products and orders.
 
-- **Frontend:** [Forever Store](https://forever-e-commerce-website-frontend.vercel.app/)
+- **Frontend:** [Forever Store](https://forever-e-commerce-website-live.vercel.app/)
 - **Admin Panel:** [Admin Dashboard](https://forever-e-commerce-website-admin.vercel.app/)
 
 ## Features
