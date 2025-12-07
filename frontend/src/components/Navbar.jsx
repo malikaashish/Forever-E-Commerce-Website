@@ -6,7 +6,7 @@ import { ShopContext } from '../context/ShopContext'
 const Navbar = () => {
 
   const [visible, setVisible] = useState(false);
-  const {showSearch,setShowSearch,getCartCount, navigate,token, setToken, setCartItems}= useContext(ShopContext);
+  const {showSearch,setShowSearch,getCartCount, navigate,token, setToken, setCartItems,adminUrl}= useContext(ShopContext);
 
   const logout = ()=>{
     navigate('/login')
@@ -38,6 +38,11 @@ const Navbar = () => {
         </NavLink>
       </ul>
       <div className='flex items-center gap-6'>
+        <Link to={adminUrl} className="relative flex items-center">
+          <span className="ml-2 px-2 py-1 bg-white border border-black text-black rounded-full text-[10px] font-semibold tracking-wide">
+            ADMIN
+          </span>
+        </Link>
         <img onClick={()=>setShowSearch(!showSearch)} src={assets.search_icon} alt="search" className='w-5 cursor-pointer'/>
         <div className='group relative'>
           <img onClick={()=>token?null:navigate('/login')} className='w-5 cursor-pointer' src={assets.profile_icon} alt="profile" />

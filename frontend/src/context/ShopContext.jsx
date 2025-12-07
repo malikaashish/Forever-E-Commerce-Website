@@ -16,6 +16,7 @@ const ShopContextProvider = (props) => {
     const [products, setProducts]= useState([]);
     const [token, setToken] = useState("")
     const navigate=useNavigate();
+    const adminUrl=import.meta.env.VITE_ADMIN_URL;
 
     const addToCart= async (itemId,size)=>{
         if(!size){
@@ -138,7 +139,7 @@ const ShopContextProvider = (props) => {
         search, setSearch, showSearch, setShowSearch,
         cartItems,addToCart,setCartItems,
         getCartCount,updateQuantity,
-        getCartAmount,navigate,setToken,token
+        getCartAmount,navigate,setToken,token,adminUrl
     }
     return ( 
         <ShopContext.Provider value={value}>
